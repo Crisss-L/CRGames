@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CRGames</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            margin: 0;
+            background-color: #f0f0f0;
+        }
+        .header-container {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            margin-bottom: 25px;
+        }
+        h1 {
+            font-size: 3rem;
+            color: #333;
+            margin: 0;
+        }
+        /* Dibujo básico de un stickman usando CSS */
+        .stickman {
+            position: relative;
+            width: 40px;
+            height: 70px;
+        }
+        .head {
+            width: 15px;
+            height: 15px;
+            border: 3px solid #333;
+            border-radius: 50%;
+            position: absolute;
+            left: 10px;
+            top: 0;
+        }
+        .body-line {
+            width: 3px;
+            height: 25px;
+            background-color: #333;
+            position: absolute;
+            left: 19px;
+            top: 18px;
+        }
+        .arm-left {
+            width: 15px;
+            height: 3px;
+            background-color: #333;
+            position: absolute;
+            left: 5px;
+            top: 25px;
+            transform: rotate(-30deg);
+        }
+        .arm-right {
+            width: 15px;
+            height: 3px;
+            background-color: #333;
+            position: absolute;
+            left: 21px;
+            top: 25px;
+            transform: rotate(30deg);
+        }
+        .leg-left {
+            width: 3px;
+            height: 20px;
+            background-color: #333;
+            position: absolute;
+            left: 14px;
+            top: 42px;
+            transform: rotate(25deg);
+        }
+        .leg-right {
+            width: 3px;
+            height: 20px;
+            background-color: #333;
+            position: absolute;
+            left: 24px;
+            top: 42px;
+            transform: rotate(-25deg);
+        }
+        /* Contenedor para organizar los enlaces en una lista vertical */
+        .links-container {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            text-align: center;
+        }
+        .game-link {
+            font-size: 1.5rem;
+            color: #0066cc;
+            text-decoration: none;
+            font-weight: bold;
+            transition: color 0.2s;
+        }
+        .game-link:hover {
+            color: #004499;
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header-container">
+        <h1>CRGames</h1>
+        <!-- Representación visual del stickman -->
+        <div class="stickman" aria-label="Stickman icon">
+            <div class="head"></div>
+            <div class="body-line"></div>
+            <div class="arm-left"></div>
+            <div class="arm-right"></div>
+            <div class="leg-left"></div>
+            <div class="leg-right"></div>
+        </div>
+    </div>
+
+    <!-- Lista de enlaces organizada verticalmente -->
+    <div class="links-container">
+        <a class="game-link" href="https://github.io">FruitCatcher</a>
+        <a class="game-link" href="https://crisss-l.github.io/AleaImage/">AleaImage</a>
+    </div>
+
+</body>
+</html>
